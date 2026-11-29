@@ -12,6 +12,7 @@
     <link rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Parkinsans:wght@300..800&&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="assets/css/colors.css">
     <link rel="stylesheet" href="assets/css/header.css">
     <link rel="stylesheet" href="assets/css/main.css">
@@ -19,6 +20,9 @@
 </head>
 
 <body>
+
+<script src="assets/js/timeline.js" defer></script>
+<script src="assets/js/particulas.js" defer></script>
 <!-- Header -->
 <header class="topbar">
     <a class="logo" href="#inicio">Ángel Q.M.</a>
@@ -33,19 +37,20 @@
 <main>
 
     <section class="videoIntro">
-        <video autoplay muted loop class="myVideo">
+        <video autoplay muted loop playsinline class="myVideo">
             <source src="assets/videos/Polito en el laberinto.mp4" type="video/mp4">
         </video>
 
-        <h1>Ángel Quintero Montes</h1>
+        <h1 style="font-family: var(--fuente-codigo);">Ángel Quintero Montes</h1>
+        <canvas id="titulo-particulas" aria-hidden="true"></canvas>
     </section>
 
     <section id="inicio" class="presen">
         <div class="presen-text">
-            <h2>Ángel Quintero Montes</h2>
+            <h2 style="font-family: var(--fuente-título);">Ángel Quintero Montes</h2>
             <p> Desarrollador junior centrado en el desarrollo de aplicaciones rápidas y fluidas.</p>
             <div class="actions">
-                <a class="btn btn-primary" href="portfolio.html">Ver mis proyectos</a>
+                <a class="btn btn-primary" href="portfolio.html">Mis proyectos</a>
                 <a class="btn" href="#contacto">Escríbeme</a>
             </div>
         </div>
@@ -58,7 +63,66 @@
     disponible: <span class="s">true</span>
 };</code></pre>
         </figure>
+
     </section>
+
+    <section class="stack">
+    <ul class="stackIconos">
+        <li><i class="devicon-java-plain"></i><span>Java</span></li>
+        <li><i class="devicon-spring-original"></i><span>Spring</span></li>
+        <li><i class="devicon-kotlin-plain"></i><span>Kotlin</span></li>
+        <li><i class="devicon-python-plain"></i><span>Python</span></li>
+        <li><i class="devicon-postgresql-plain"></i><span>SQL</span></li>
+        <li><i class="devicon-git-plain"></i><span>Git</span></li>
+        <li><i class="devicon-docker-plain"></i><span>Docker</span></li>
+        <li><i class="devicon-html5-plain"></i><span>HTML</span></li>
+        <li><i class="devicon-css3-plain"></i><span>CSS</span></li>
+        <li><i class="devicon-javascript-plain"></i><span>JavaScript</span></li>
+    </ul>
+    </section>
+<!--    TODO AÑADIR TIMELINES ESTUDIOS Y EXPERIENCIA    -->
+
+    <section id="trayectoria">
+        <h2>Trayectoria</h2>
+
+        <div class="lineas">
+
+            <div class="linea">
+                <h3>Estudios y certificaciones</h3>
+                <div class="timelineV">
+                    <article class="hitoV">
+                        <time datetime="2022-09">Sep 2022</time>
+                        <h4>Inicio del grado</h4>
+                        <p>Una frase sobre lo que hiciste o aprendiste.</p>
+                    </article>
+                    <article class="hitoV">
+                        <time datetime="2024-06">Jun 2024</time>
+                        <h4>C1 Advanced · Cambridge</h4>
+                        <p>Una frase sobre lo que hiciste o aprendiste.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="linea">
+                <h3>Trabajo y experiencia</h3>
+                <div class="timelineV">
+                    <article class="hitoV">
+                        <time datetime="2024-03">Mar 2024</time>
+                        <h4>Prácticas</h4>
+                        <p>Una frase sobre lo que hiciste o aprendiste.</p>
+                    </article>
+                    <article class="hitoV">
+                        <time datetime="2025-01">Ene 2025</time>
+                        <h4>Puesto actual</h4>
+                        <p>Una frase sobre lo que hiciste o aprendiste.</p>
+                    </article>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
 
     <section id="sobreMi" class="intro">
         <div class="intro-text">
@@ -69,14 +133,15 @@
                 ingeniero y crear productos propios.</p>
         </div>
 
-        <a class="btn btn-primary" href="../assets/CV_English.pdf" download><i class="icon fa-solid fa-download"></i>Curriculum</a>
+        <a class="btn btn-primary" href="assets/AngelQuintero_CV.pdf" download><i class="icon fa-solid fa-download"></i>Curriculum</a>
 
     </section>
 
     <section id="habilidades" class="skills">
+
         <div class="skillRow">
             <div class="skillType">
-                <h2 style="font-size: 2.5rem;">HABILIDADES TÉCNICAS</h2>
+                <h2>HABILIDADES TÉCNICAS</h2>
                 <div class="skillBlock">
                     <h3>C1 (Advanced) - Cambridge School</h3>
                 </div>
@@ -111,7 +176,7 @@
 
         <div class="skillRow invertida">
             <div class="skillType">
-                <h2 style="font-size: 2.5rem;">HABILIDADES PERSONALES</h2>
+                <h2>HABILIDADES PERSONALES</h2>
                 <div class="skillBlock">
                     <ul class="texto">
                         <li>Trabajo en equipo</li>
@@ -130,13 +195,10 @@
 
     </section>
 
-    <div id="videoResumen">
-        <p>Aquí dejo una recopilación de los mejores proyectos que he realizado hasta la fecha.</p>
-        <video controls>
-            <source src="assets/videos/Polito en el laberinto.mp4" type="video/mp4">
-        </video>
-    </div>
 
+    <!--    TODO AÑADIR TIMELINES ESTUDIOS Y EXPERIENCIA    -->
+
+<!--    TODO AÑADIR CERTIFICADOS    -->
 
     <!-- CONTACTO -->
     <section id="contacto" class="contact">

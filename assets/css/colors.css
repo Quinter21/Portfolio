@@ -1,16 +1,17 @@
 /* ----- Colores y tipografía ----- */
 
 :root {
-    --fondo: #14221d;
-    --superficie: #344C36;
+    --fondo:#466C3D;
+    --superficie: #466C3D;
     --tinta: #14221d;
     --tinta-suave: #14221d;
 
-    --acento: #fab128;
+    --acento: #cbdf90;
     --acento-texto: #14221d;
     --borde: #447448;
     --blanco: #ebe1ce;
-    --resalte: #fab128;
+   /* --resalte: #fab128;  */
+    --resalte: #cbdf90;
     --codigo-fondo: #17203a;
 
     --fuente-header: "Parkinsans", system-ui, sans-serif;
