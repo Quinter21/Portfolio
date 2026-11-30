@@ -127,11 +127,21 @@
   gap: .6rem;
   font-weight: 600;
   font-size: clamp(.75rem, 2.4vw, 1rem);
+  transition: background .3s;
 }
-
 .stackIconos i {
   font-size: clamp(1rem, 6vw, 3.5rem);
+  transition: transform .5s cubic-bezier(.5, 1.6, .8, 1);
 }
+
+.stackIconos li:hover {
+    background: #E4D5B9;
+}
+.stackIconos li:hover i {
+    transform: scale(1.25);
+}
+
+
 
 
 /* SOBRE MI */
@@ -205,6 +215,32 @@
 		font-weight: 500;
 		break-inside: avoid;
 	}
+
+
+.skillBlock h3.conBandera {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.skillBlock h3.conBandera .bandera {
+    height: 0.95em;        /* escala con el tamaño de tu h3 */
+    width: auto;
+    aspect-ratio: 2 / 1;
+    flex-shrink: 0;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s ease;
+}
+
+/* Detalle sutil para llamar la atención sin cambiar el aspecto */
+.skillBlock h3.conBandera:hover .bandera {
+    transform: scale(1.25) rotate(-4deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skillBlock h3.conBandera .bandera { transition: none; }
+}
 
 /*RESUMEN*/
 #videoResumen {
