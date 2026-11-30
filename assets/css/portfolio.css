@@ -81,40 +81,37 @@ h1 {
 
 /*CARDS*/
 .cardList {
-    max-width: none;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    column-gap: 5%;
+    column-gap: 3%;
     justify-content: space-between;
     padding-inline: max(1.25rem, 10%);
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
 	box-shadow: 0 2px 8px rgba(140,150,57,0.2);
     border-radius: 20px;
-    background-color: var(--fondo);
     border-radius: 14px;
     box-shadow: 8px 8px 0 var(--resalte);
+    background: var(--superficie);
+    border: 2px solid var(--superficie);
+    overflow: hidden;
 }
-    .card a img {
-        border-top-left-radius: 14px;
-        border-top-right-radius: 14px;
+    .card img {
         width: 100%;
-        height: 10rem;
-        object-fit: cover;
-        display: block;
+          aspect-ratio: 5 / 3;
+          object-fit: cover;
+          background: var(--borde);
     }
-	.card:hover {
-		box-shadow: 5px 5px 8px 5px rgba(90, 96, 36, 0.42), -2px -0px 8px 5px rgba(90, 96, 36, 0.42);
-	}
-    .card a {
+	.card:hover { box-shadow: 5px 5px 8px 5px rgba(90, 96, 36, 0.42), -2px -0px 8px 5px rgba(90, 96, 36, 0.42); }
+
+    .card {
         color: var(--blanco);
         text-decoration: none;
     }
-    .card a:visited {
-        color: var(--blanco);
-        text-decoration: none;
-    }
+
 	.card h2, .card p {
         display: flex;
         flex-direction: column;
@@ -124,35 +121,45 @@ h1 {
         color: var(--resalte);
         font-size: 1.5rem;
     }
-    .card .container {
-        display: block;
+
+    .card-footer {
+        margin-top:auto;
     }
 
+    .tags {
+        list-style: none;
+        margin: 0.5rem 1rem;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: .4rem; }
 
-
-
-    .code-card {
-      margin: 0;
-      position: relative;
-      background: var(--codigo-fondo);
-      color: #dfe6ff;
-      border-radius: 14px;
-      padding: 3.5rem 1.5rem 1.5rem;
-      box-shadow: 8px 8px 0 var(--resalte);
+    .tags li {
+      font-family: var(--fuente-codigo);
+      font-size: .8rem;
+      padding: .15rem .55rem;
+      border: 1px solid var(--blanco);
+      border-radius: 6px;
+      color: var(--blanco);
     }
-    .code-card pre { margin: 0; overflow-x: auto; }
-    .code-card code { font-family: var(--fuente-codigo); font-size: .95rem; line-height: 1.7; }
-    .code-card .k { color: #ff8fb1; }
-    .code-card .s { color: #9be58c; }
-    .code-card .n { color: #ffd84d; }
-    .avatar {
-      position: absolute;
-      top: -2rem;
-      left: 22.5rem;
-      width: 90px;
-      height: 90px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid var(--superficie);
-      background: var(--borde); /* se ve si aún no has puesto la foto */
+
+    .links {
+        display: flex;
+        gap: 1rem;
+        margin: auto 1rem 1rem;
+        font-weight: 400;
+    }
+    .links a {
+        color: var(--blanco);
+        text-decoration: none;
+    }
+
+    .links a:visited {
+        color: var(--blanco);
+        text-decoration: none;
+    }
+
+    .links a:hover {
+        font-weight: 600;
+        color: var(--resalte);
     }
